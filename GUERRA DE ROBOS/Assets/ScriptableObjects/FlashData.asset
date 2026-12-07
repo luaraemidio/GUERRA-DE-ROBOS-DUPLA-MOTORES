@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c47a4a5b71474648aa4c43f9d6347b2, type: 3}
+  m_Name: FlashData
+  m_EditorClassIdentifier: Assembly-CSharp::RoboData
+  nome: Flash
+  prefab: {fileID: 8431980862643528732, guid: ac9985de183a9334b9f8c26f596d1a80, type: 3}
+  corPrimaria: {r: 1, g: 0.8866233, b: 0, a: 1}
+  corSecundaria: {r: 0.89130974, g: 0, b: 1, a: 1}
+  tamanho: 0.85
+  velocidade: 8
+  forca: 9
+  massa: 1
+  alcance: 2.8
+  cooldown: 2.5
